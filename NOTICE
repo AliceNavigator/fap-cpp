@@ -1,0 +1,24 @@
+fap-cpp
+Copyright (c) 2026 AliceNavigator
+
+This product is a C++ rewrite of fish-audio-preprocess
+(https://github.com/fishaudio/audio-preprocess),
+Copyright 2023 Fish Audio, licensed under the Apache License, Version 2.0.
+The full text of that license is in LICENSE.
+
+Significant changes from the original work:
+
+  - reimplemented in C++ (the original is Python); behaviour is intended to
+    match, and is tested for identical output
+  - reduced to four commands: length, frequency, loudness-norm, slice-audio-v2;
+    the remaining commands of the original are not implemented
+  - the pitch tracker, the loudness meter and the slicer are native
+    reimplementations rather than calls into librosa / pyloudnorm / Praat
+  - added profile-guided optimisation scripts and a comparison harness
+
+The slicing algorithm derives from openvpi/audio-slicer, which is MIT licensed;
+its notice is reproduced in third_party/licenses/openvpi-audio-slicer-MIT.txt.
+
+Other third-party components are built from the vendored sources under
+third_party/src/ and are covered by their own licences, listed with versions and
+checksums in third_party/README.md.

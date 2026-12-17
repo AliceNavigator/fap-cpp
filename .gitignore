@@ -1,0 +1,27 @@
+# build output (anchored to the project root: third_party/src/mpg123-*/build/
+# is part of the vendored upstream sources)
+/build/
+/bin/
+/obj/
+
+# profiles are build artifacts, regenerate with train.bat
+pgo/
+train_data/
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+
+# toolchain leftovers
+*.exe
+*.o
+*.ilk
+*.pdb
+*.exp
+*.lib
+
+# editors / os
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
